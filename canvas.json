@@ -1,0 +1,50 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6300,
+      "title": "Landing page",
+      "expand": "fill"
+    },
+    {
+      "file": "Services.dc.html",
+      "x": 880,
+      "y": 0,
+      "w": 1440,
+      "h": 8000,
+      "title": "Services",
+      "expand": "fill",
+      "page": "page-h86x1d"
+    },
+    {
+      "file": "About.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 8000,
+      "title": "About Us",
+      "expand": "fill",
+      "page": "page-about"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [
+    {
+      "id": "page-1",
+      "name": "Home"
+    },
+    {
+      "id": "page-h86x1d",
+      "name": "Services"
+    },
+    {
+      "id": "page-about",
+      "name": "About Us"
+    }
+  ]
+}
